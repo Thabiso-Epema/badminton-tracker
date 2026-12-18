@@ -12,7 +12,7 @@ Written 21 August 2026.
 
 **`Bmt WC Tool`** — `c:\Users\Thabi\Documents\Ideas\Bmt WC Tool`, published at
 <https://thabiso-epema.github.io/my-world-championships/>, repo
-`carefulCamel61097/my-world-championships`.
+`Thabiso-Epema/my-world-championships`.
 
 An unofficial tracker for the BWF World Championships 2026 (17–23 August, New Delhi).
 It works and it is finished. Its spine is a single hardcoded tournament:
