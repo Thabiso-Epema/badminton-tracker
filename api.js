@@ -828,7 +828,7 @@ async function yearTournaments(year, opts = {}) {
  * ⚠️⚠️ **The first call fails on the deployed site and the second one is why
  * this page works at all.** `vue-tmt-schedule` is the single route on BWF's API
  * that does not reflect the request origin into `Access-Control-Allow-Origin`:
- * from `https://carefulcamel61097.github.io` it fails CORS outright, while every
+ * from `https://thabiso-epema.github.io` it fails CORS outright, while every
  * other route this app touches answers 200 with the origin echoed back and
  * `Vary: Origin` set properly. Measured 6 September 2026 — every attempt, and
  * with `cache: 'reload'` to rule out a stale cached copy. It works from

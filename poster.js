@@ -145,7 +145,7 @@ export const POSTER = {
 const KIND_NAME = { MS: 'Men’s singles', WS: 'Women’s singles' };
 
 /** Where this thing came from, printed on every export. */
-export const POSTER_LINK = 'carefulcamel61097.github.io/badminton-tracker';
+export const POSTER_LINK = 'thabiso-epema.github.io/badminton-tracker';
 export const POSTER_AVATAR = 'data/avatar.png';
 
 /**

@@ -11,7 +11,7 @@ Written 21 August 2026.
 ## The project this replaces
 
 **`Bmt WC Tool`** — `c:\Users\Thabi\Documents\Ideas\Bmt WC Tool`, published at
-<https://carefulcamel61097.github.io/my-world-championships/>, repo
+<https://thabiso-epema.github.io/my-world-championships/>, repo
 `carefulCamel61097/my-world-championships`.
 
 An unofficial tracker for the BWF World Championships 2026 (17–23 August, New Delhi).
@@ -1611,7 +1611,7 @@ it.** 2.x recorded that `vue-tmt-schedule` is the one route on BWF's API that do
 the request origin into `Access-Control-Allow-Origin`, so from the deployed site it failed
 CORS and `loadSchedule` fell back to reading the whole year calendar through
 `scheduleFromYear`. Some time between 6 September and 25 October 2026 **BWF fixed their edge
-config** — measured: the route now answers 200 from `https://carefulcamel61097.github.io`.
+config** — measured: the route now answers 200 from `https://thabiso-epema.github.io`.
 The primary came back to life, the fallback stopped running, and the page lost the one source
 that could see the whole calendar.
 
@@ -2784,7 +2784,7 @@ overlap longer.
 
 ### 3.5a One BWF route will not answer the deployed site *(fixed 6 Sep 2026)*
 
-The Tournament page on https://carefulcamel61097.github.io said **"Could not load from BWF:
+The Tournament page on https://thabiso-epema.github.io said **"Could not load from BWF:
 Failed to fetch"**. Reported by the user; it had presumably never worked there.
 
 ⚠️⚠️ **`vue-tmt-schedule` is the only route on BWF's API that does not reflect the request
@@ -2799,7 +2799,7 @@ origin into `Access-Control-Allow-Origin`.** Measured from the deployed origin, 
 | `tournaments/day-matches` | 200 | 200 |
 | `vue-popular-players` | 200 | 200 |
 
-Every working route comes back with `access-control-allow-origin: https://carefulcamel61097.github.io`
+Every working route comes back with `access-control-allow-origin: https://thabiso-epema.github.io`
 and `vary: Origin`, so their CORS setup is right in general and has a gap on one route. The
 broken one fails on every attempt and with `cache: 'reload'`, so it is not a cached copy carrying
 somebody else's ACAO. Nothing about the request changes it.

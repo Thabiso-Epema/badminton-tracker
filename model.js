@@ -2363,7 +2363,7 @@ export function pickTournament(schedule, today, wantCode) {
  * ⚠️⚠️ **This exists because BWF's own schedule endpoint is not reachable from
  * the deployed site.** `vue-tmt-schedule` is the one route on their API that
  * does not reflect the request origin into `Access-Control-Allow-Origin`, so
- * from `https://carefulcamel61097.github.io` it fails CORS while every other
+ * from `https://thabiso-epema.github.io` it fails CORS while every other
  * route — `vue-player-summary`, `vue-tournament-draws`, `tournaments/day-matches`
  * and the rest — answers 200 with the origin echoed back and `Vary: Origin` set
  * correctly. Measured 6 September 2026, on every attempt, with `cache: 'reload'`.

@@ -1,15 +1,15 @@
 # Badminton Season Tracker
 
-### → [carefulcamel61097.github.io/badminton-tracker](https://carefulcamel61097.github.io/badminton-tracker/)
+### → [thabiso-epema.github.io/badminton-tracker](https://thabiso-epema.github.io/badminton-tracker/)
 
 It runs there. Nothing to install.
 
 | | |
 |---|---|
-| [Seasons](https://carefulcamel61097.github.io/badminton-tracker/#p=57945) | a career, one row per season |
-| [Compare](https://carefulcamel61097.github.io/badminton-tracker/#p=57945&pg=compare&v=h&c=87442) | two honours boards facing each other |
-| [Tournament](https://carefulcamel61097.github.io/badminton-tracker/#pg=tmt) | whatever BWF has on this week |
-| [Winners](https://carefulcamel61097.github.io/badminton-tracker/#pg=winners) | every season's biggest titles, as faces |
+| [Seasons](https://thabiso-epema.github.io/badminton-tracker/#p=57945) | a career, one row per season |
+| [Compare](https://thabiso-epema.github.io/badminton-tracker/#p=57945&pg=compare&v=h&c=87442) | two honours boards facing each other |
+| [Tournament](https://thabiso-epema.github.io/badminton-tracker/#pg=tmt) | whatever BWF has on this week |
+| [Winners](https://thabiso-epema.github.io/badminton-tracker/#pg=winners) | every season's biggest titles, as faces |
 
 An unofficial fan tool for looking at a badminton player's whole career: one row per
 season with the most recent at the top, one square per tournament within it, each a gauge
@@ -496,7 +496,7 @@ which of the three it is.
 ⚠️⚠️ **One BWF route will not answer the deployed site, and the Tournament page routes around
 it.** `vue-tmt-schedule` — "which tournament is live, which just finished, which is next" — is
 the single route on their API that does not reflect the request origin into
-`Access-Control-Allow-Origin`, so from `https://carefulcamel61097.github.io` it fails CORS while
+`Access-Control-Allow-Origin`, so from `https://thabiso-epema.github.io` it fails CORS while
 every other route the app touches answers 200 with the origin echoed back and `Vary: Origin` set.
 It works from `http://127.0.0.1`, which is why the whole test suite is blind to it. Measured 6
 September 2026 on every attempt, cache-busted.
